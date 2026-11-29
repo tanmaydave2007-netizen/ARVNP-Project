@@ -1,7 +1,7 @@
 import cv2
 import easyocr
 import numpy as np
-import time
+import time 
 
 # 1. Initialize Reader (ગ્રાફિક્સ કાર્ડ na હોય તો gpu=False)
 reader = easyocr.Reader(['en'], gpu=False) 
