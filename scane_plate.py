@@ -7,7 +7,7 @@ import re
 import time
 import numpy as np
 
-# ===================================================
+# =================================================== 
 # 1. SQLITE DATABASE INITIALIZATION & SETUP
 # ===================================================
 db_file = "anpr_database.db"
